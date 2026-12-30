@@ -10,7 +10,7 @@ checksum = "6bd9d4c6bda73d279b37752843f839504e93eca14de639eb2bcaae09ea194711"
 
 [[package]]
 name = "lean-export-shard"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "lean-export-index",
 ]
