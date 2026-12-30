@@ -22,7 +22,6 @@ autoexamples = false
 autotests = false
 autobenches = false
 description = "Dependency-closed, capacity-bounded shard planning, writing and validation for lean4export NDJSON streams (prefix mechanics)"
-repository = "https://github.com/SuperInstance/lean-export-shard"
 homepage = "https://crates.io/crates/lean-export-shard"
 documentation = "https://docs.rs/lean-export-shard"
 readme = "README.md"
@@ -38,6 +37,7 @@ categories = [
     "development-tools",
 ]
 license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/lean-export-shard"
 
 [lib]
 name = "lean_export_shard"
